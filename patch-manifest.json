@@ -1,0 +1,9 @@
+{
+  "patch_version": "0.5.1-p1",
+  "base_version": "0.5.1",
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p1-patch.pck.b64",
+  "patch_encoding": "base64",
+  "patch_size": 644172,
+  "patch_sha256": "cf13e10f3ef73449f2dabbb177b8b78476f4d5041f649002e27041f54f9303ee",
+  "notes": "Opening economy fixes: food growth gate, route reserve, dock slots, dwell bar, safe-area inset, Gather Overdrive, save-on-action."
+}
