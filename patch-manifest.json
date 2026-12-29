@@ -1,9 +1,9 @@
 {
-  "patch_version": "0.5.1-p2",
+  "patch_version": "0.5.1-p3",
   "base_version": "0.5.1",
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p2-patch.pck.b64",
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p3-patch.pck.b64",
   "patch_encoding": "base64",
-  "patch_size": 671480,
-  "patch_sha256": "300bbb76b3d521f53de99a022db72d42551218d783197c4792ac6ebda304ba2b",
-  "notes": "Rig and Ag Dome progress bars, Ag Dome repair timer (18 min), stuck-ship controls: release sends ships home, idle-at-rig ships assignable from ship card and Fleet."
+  "patch_size": 698580,
+  "patch_sha256": "7d5d2e1dca4da11594994575cf3bbba6ad199aa62451134f2cf2d578af79efbd",
+  "notes": "Per-ship Orders board (Gather, Route between any two endpoints incl. rig-to-rig, Return, Hold) via ship card and All Ships list; ship numbering phantom fixed and hidden from cards; gather 360/hr, refining 216/hr, transfer 0.25/s so one hauler keeps up."
 }
