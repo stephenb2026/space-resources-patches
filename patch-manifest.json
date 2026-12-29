@@ -1,9 +1,9 @@
 {
     "base_version": "0.5.1",
-    "notes": "Retire Supply and Freighter ships from their card (refund scales with condition; Scouts cannot retire). Salvage rigs: shut down, haul refined surplus, fuel and Parts out, final salvage engages automatically when empty. Ag Dome discovery fork: Repair into infrastructure or Salvage for rarity items straight to Inventory; repaired domes salvage like rigs. Resource trend window now runs while you are away. Changing a route leg's cargo unloads existing cargo first -- nothing converts -- and cancelling a planned load asks for confirmation.",
+    "notes": "Fixed rig and dome cards: DETAILS opens the detail rows again (it was showing the same buttons), and DETAILS / SALVAGE now share one row so both fit on a short landscape screen.",
     "patch_encoding": "base64",
-    "patch_sha256": "7a13126f58495c4f49aa01eb8327948bac2a39e818472bbe1f160c09b46c0244",
-    "patch_size": 1549668,
-    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p6-patch.pck.b64",
-    "patch_version": "0.5.1-p6"
+    "patch_sha256": "6949e1da0172b48ad7cdecd4c28f81f7eb8366e32e8504c0fcabf472545f6605",
+    "patch_size": 1550468,
+    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p7-patch.pck.b64",
+    "patch_version": "0.5.1-p7"
 }
