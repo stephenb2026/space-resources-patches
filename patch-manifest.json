@@ -1,9 +1,9 @@
 {
     "base_version": "0.5.1",
-    "notes": "Fixed rig and dome cards: DETAILS opens the detail rows again (it was showing the same buttons), and DETAILS / SALVAGE now share one row so both fit on a short landscape screen.",
+    "notes": "Building upgrades repriced (level 2: 800 ore / 300 water, then 1.5x per level, Station 3x); portrait text bigger with 4x3 Views grid; rig/dome DETAILS panel fits portrait; Ice Rig debris black field fixed; route cargo confirmation scoped to its own leg; resource Net rate decluttered.",
     "patch_encoding": "base64",
-    "patch_sha256": "6949e1da0172b48ad7cdecd4c28f81f7eb8366e32e8504c0fcabf472545f6605",
-    "patch_size": 1550468,
-    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p7-patch.pck.b64",
-    "patch_version": "0.5.1-p7"
+    "patch_sha256": "4cc0a3d2db019f364ddf6faec36137714be85c92685aa5805eb42fa1792c1a62",
+    "patch_size": 1666108,
+    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p8-patch.pck.b64",
+    "patch_version": "0.5.1-p8"
 }
