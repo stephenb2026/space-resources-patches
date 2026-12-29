@@ -1,9 +1,9 @@
 {
-  "patch_version": "0.5.1-p3",
+  "patch_version": "0.5.1-p4",
   "base_version": "0.5.1",
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p3-patch.pck.b64",
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p4-patch.pck.b64",
   "patch_encoding": "base64",
-  "patch_size": 698580,
-  "patch_sha256": "7d5d2e1dca4da11594994575cf3bbba6ad199aa62451134f2cf2d578af79efbd",
-  "notes": "Per-ship Orders board (Gather, Route between any two endpoints incl. rig-to-rig, Return, Hold) via ship card and All Ships list; ship numbering phantom fixed and hidden from cards; gather 360/hr, refining 216/hr, transfer 0.25/s so one hauler keeps up."
+  "patch_size": 1485360,
+  "patch_sha256": "34f578db7e247fc7f032bfe98581772ce41d41a07a1686c4339d804991ffebb5",
+  "notes": "Welcome Back offline summary (15+ min away, Close only); achievement ladders scaled (Distance x100, Population x3, Clouds Scouted x20); observed rates over 10 minutes; whole-number displays; Heavy Freighter card; rig/dome fuel halved and Maintenance Bay fuel cut so the base Refinery keeps up. Portrait mode needs the updated APK from Drive."
 }
