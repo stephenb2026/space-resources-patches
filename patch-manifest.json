@@ -1,9 +1,9 @@
 {
     "base_version": "0.5.1",
-    "notes": "Profile Boosts panel and active-boost card timers; Inventory boosts above items; Ice cloud/raw ice naming; Harvest fuel bonuses and 3m dwell; Scout fuel costs in whole numbers; rig refuel below 10; Fleet storage bars and Ag Domes hidden until unlock; portrait Views and resource details decluttered; achievement scaling.",
+    "notes": "Nebula rename; Population card; resource and Stellar Credits declutter; Base portrait cards; Fleet refined totals; red retire and salvage progress bars; salvage haul-out fix; map tap boxes and dock sides; one Net number; flat 30fps battery cap; rig Parts cap and refining floor; Harvest icon fixes; Survey I removed; out-of-range sector card; achievement scaling.",
     "patch_encoding": "base64",
-    "patch_sha256": "13e53696f95709025400fdb8e4feb1a11e17a1e707d41aed29e84a07740a607a",
-    "patch_size": 1720072,
-    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p10-patch.pck.b64",
-    "patch_version": "0.5.1-p10"
+    "patch_sha256": "aa924f6f08de39ec0b2c7fa52a766e455a7876955d67fe0b2f90754153cb7dcd",
+    "patch_size": 2328680,
+    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p11-patch.pck.b64",
+    "patch_version": "0.5.1-p11"
 }
