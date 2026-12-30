@@ -1,9 +1,9 @@
 {
   "base_version": "0.5.1",
-  "notes": "Mailbox with alpha compensation pack; fuel floor + Refinery output up; assign/unload/roster fixes.",
+  "notes": "Mailbox hotfix: panel opens full size, button shows waiting pack count.",
   "patch_encoding": "base64",
-  "patch_sha256": "5c04c442a94578d8c005cd38571b66b319bb93936652f3df6df929b415c8aa0d",
-  "patch_size": 2347064,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p15-patch.pck.b64",
-  "patch_version": "0.5.1-p15"
+  "patch_sha256": "86751aec09212a4f06b1679ffadc0fd9a66e814473b456b51fe03cb7ebbb5bae",
+  "patch_size": 2347704,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p16-patch.pck.b64",
+  "patch_version": "0.5.1-p16"
 }
