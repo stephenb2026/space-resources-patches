@@ -1,9 +1,9 @@
 {
     "base_version": "0.5.1",
-    "notes": "Cloud Harvest: Scout strips a surveyed cloud once for a rarity item pack (Legendary adds a surprise buff/speedup), cloud disappears into normal respawn; Harvest Rewards pop-up on Scout return, or in Welcome Back if away; cloud cards show rig cost and exact shortfall; portrait bottom bar no longer clips.",
+    "notes": "Profile Boosts panel and active-boost card timers; Inventory boosts above items; Ice cloud/raw ice naming; Harvest fuel bonuses and 3m dwell; Scout fuel costs in whole numbers; rig refuel below 10; Fleet storage bars and Ag Domes hidden until unlock; portrait Views and resource details decluttered; achievement scaling.",
     "patch_encoding": "base64",
-    "patch_sha256": "38796c148d02b9633df6356adf3229e3dfd3d86552f0354e96e996a86100e1af",
-    "patch_size": 1698968,
-    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p9-patch.pck.b64",
-    "patch_version": "0.5.1-p9"
+    "patch_sha256": "13e53696f95709025400fdb8e4feb1a11e17a1e707d41aed29e84a07740a607a",
+    "patch_size": 1720072,
+    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p10-patch.pck.b64",
+    "patch_version": "0.5.1-p10"
 }
