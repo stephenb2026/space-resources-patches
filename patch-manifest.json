@@ -1,9 +1,9 @@
 {
   "base_version": "0.5.1",
-  "notes": "Water economy rebalanced; achievements rescaled; nebula respawn research on offline timescale; research costs sanity-rebalanced.",
+  "notes": "Mailbox with alpha compensation pack; fuel floor + Refinery output up; assign/unload/roster fixes.",
   "patch_encoding": "base64",
-  "patch_sha256": "358a2874e71a644907f7d656e4b44a16b702ef7b074a86fd5690d51643198701",
-  "patch_size": 2340760,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p14-patch.pck.b64",
-  "patch_version": "0.5.1-p14"
+  "patch_sha256": "5c04c442a94578d8c005cd38571b66b319bb93936652f3df6df929b415c8aa0d",
+  "patch_size": 2347064,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p15-patch.pck.b64",
+  "patch_version": "0.5.1-p15"
 }
