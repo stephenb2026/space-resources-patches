@@ -1,9 +1,9 @@
 {
     "base_version": "0.5.1",
-    "notes": "Building upgrades repriced (level 2: 800 ore / 300 water, then 1.5x per level, Station 3x); portrait text bigger with 4x3 Views grid; rig/dome DETAILS panel fits portrait; Ice Rig debris black field fixed; route cargo confirmation scoped to its own leg; resource Net rate decluttered.",
+    "notes": "Cloud Harvest: Scout strips a surveyed cloud once for a rarity item pack (Legendary adds a surprise buff/speedup), cloud disappears into normal respawn; Harvest Rewards pop-up on Scout return, or in Welcome Back if away; cloud cards show rig cost and exact shortfall; portrait bottom bar no longer clips.",
     "patch_encoding": "base64",
-    "patch_sha256": "4cc0a3d2db019f364ddf6faec36137714be85c92685aa5805eb42fa1792c1a62",
-    "patch_size": 1666108,
-    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p8-patch.pck.b64",
-    "patch_version": "0.5.1-p8"
+    "patch_sha256": "38796c148d02b9633df6356adf3229e3dfd3d86552f0354e96e996a86100e1af",
+    "patch_size": 1698968,
+    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p9-patch.pck.b64",
+    "patch_version": "0.5.1-p9"
 }
