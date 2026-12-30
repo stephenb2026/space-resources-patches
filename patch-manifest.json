@@ -1,9 +1,9 @@
 {
   "base_version": "0.5.1",
-  "notes": "Assign fixed for returning ships; maintenance rebalanced (3x wear range, half service time); rig fuel burn halved to 9/hr.",
+  "notes": "Water economy rebalanced; achievements rescaled; nebula respawn research on offline timescale; research costs sanity-rebalanced.",
   "patch_encoding": "base64",
-  "patch_sha256": "3bed4d7afa738d70b510a78f9c4bce4be5348a4f7625ee9c6727fa28cd5f28e4",
-  "patch_size": 2340792,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p13-patch.pck.b64",
-  "patch_version": "0.5.1-p13"
+  "patch_sha256": "358a2874e71a644907f7d656e4b44a16b702ef7b074a86fd5690d51643198701",
+  "patch_size": 2340760,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p14-patch.pck.b64",
+  "patch_version": "0.5.1-p14"
 }
