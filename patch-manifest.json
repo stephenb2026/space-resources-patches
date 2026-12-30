@@ -1,9 +1,9 @@
 {
-    "base_version": "0.5.1",
-    "notes": "Settings in Profile with 30/60 FPS toggle; tooltip flicker fixed; gather ships service at their rig; rig service slip visible; ship parking inside the nebula; survey range from the starting sectors; nebula rarity boosts refining; population growth reserve in upkeep hours; research trees de-cluttered to three per row with Rank III Prospect/Refine.",
-    "patch_encoding": "base64",
-    "patch_sha256": "addc93bf339f1f53b8493405b30b156585d2b2a0aa2fa175e397c18dce341697",
-    "patch_size": 2340088,
-    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p12-patch.pck.b64",
-    "patch_version": "0.5.1-p12"
+  "base_version": "0.5.1",
+  "notes": "Assign fixed for returning ships; maintenance rebalanced (3x wear range, half service time); rig fuel burn halved to 9/hr.",
+  "patch_encoding": "base64",
+  "patch_sha256": "3bed4d7afa738d70b510a78f9c4bce4be5348a4f7625ee9c6727fa28cd5f28e4",
+  "patch_size": 2340792,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p13-patch.pck.b64",
+  "patch_version": "0.5.1-p13"
 }
