@@ -1,9 +1,9 @@
 {
   "base_version": "0.5.1",
-  "notes": "Offline hauling at full speed; fuel floor offline only.",
+  "notes": "Offline fuel floor covers loading; compensation pack in mailbox.",
   "patch_encoding": "base64",
-  "patch_sha256": "796c322d6ee95050ff981a7bd3437a3233a9377cacf3d77b02088d68f168998b",
-  "patch_size": 2348584,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p18-patch.pck.b64",
-  "patch_version": "0.5.1-p18"
+  "patch_sha256": "690094bfd12859de768b71549b26f6debe303ce33039962445348f250bed155d",
+  "patch_size": 2348968,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p19-patch.pck.b64",
+  "patch_version": "0.5.1-p19"
 }
