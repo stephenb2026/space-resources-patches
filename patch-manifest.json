@@ -1,9 +1,9 @@
 {
   "base_version": "0.5.1",
-  "notes": "Route ceiling 100% fill; SPEED UP buttons; mailbox delete.",
+  "notes": "Per-ship transport lines; refinery carry cap.",
   "patch_encoding": "base64",
-  "patch_sha256": "606690449dcd86cc5d562a8f55b8dce41d9ab9dc2f0d7e3fcc2ff53109450c08",
-  "patch_size": 2354776,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p20-patch.pck.b64",
-  "patch_version": "0.5.1-p20"
+  "patch_sha256": "692989f73b41cca86b56d1f6f516cbfdea80f00a90413e4183f997b70ca7814d",
+  "patch_size": 2359592,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p21-patch.pck.b64",
+  "patch_version": "0.5.1-p21"
 }
