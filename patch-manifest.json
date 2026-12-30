@@ -1,9 +1,9 @@
 {
   "base_version": "0.5.1",
-  "notes": "Compensation pack corrected: fuel drums arrive; corrected pack for prior claims.",
+  "notes": "Offline hauling at full speed; fuel floor offline only.",
   "patch_encoding": "base64",
-  "patch_sha256": "51c665d5d8e3c0e807c50e5a5a69abb2d03d65f6f4b033e81493a92199e84fc5",
-  "patch_size": 2348264,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p17-patch.pck.b64",
-  "patch_version": "0.5.1-p17"
+  "patch_sha256": "796c322d6ee95050ff981a7bd3437a3233a9377cacf3d77b02088d68f168998b",
+  "patch_size": 2348584,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p18-patch.pck.b64",
+  "patch_version": "0.5.1-p18"
 }
