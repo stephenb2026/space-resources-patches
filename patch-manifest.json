@@ -1,9 +1,9 @@
 {
     "base_version": "0.5.1",
-    "notes": "Nebula rename; Population card; resource and Stellar Credits declutter; Base portrait cards; Fleet refined totals; red retire and salvage progress bars; salvage haul-out fix; map tap boxes and dock sides; one Net number; flat 30fps battery cap; rig Parts cap and refining floor; Harvest icon fixes; Survey I removed; out-of-range sector card; achievement scaling.",
+    "notes": "Settings in Profile with 30/60 FPS toggle; tooltip flicker fixed; gather ships service at their rig; rig service slip visible; ship parking inside the nebula; survey range from the starting sectors; nebula rarity boosts refining; population growth reserve in upkeep hours; research trees de-cluttered to three per row with Rank III Prospect/Refine.",
     "patch_encoding": "base64",
-    "patch_sha256": "aa924f6f08de39ec0b2c7fa52a766e455a7876955d67fe0b2f90754153cb7dcd",
-    "patch_size": 2328680,
-    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p11-patch.pck.b64",
-    "patch_version": "0.5.1-p11"
+    "patch_sha256": "addc93bf339f1f53b8493405b30b156585d2b2a0aa2fa175e397c18dce341697",
+    "patch_size": 2340088,
+    "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p12-patch.pck.b64",
+    "patch_version": "0.5.1-p12"
 }
