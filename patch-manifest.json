@@ -1,9 +1,9 @@
 {
   "base_version": "0.5.1",
-  "notes": "Offline fuel floor covers loading; compensation pack in mailbox.",
+  "notes": "Route ceiling 100% fill; SPEED UP buttons; mailbox delete.",
   "patch_encoding": "base64",
-  "patch_sha256": "690094bfd12859de768b71549b26f6debe303ce33039962445348f250bed155d",
-  "patch_size": 2348968,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p19-patch.pck.b64",
-  "patch_version": "0.5.1-p19"
+  "patch_sha256": "606690449dcd86cc5d562a8f55b8dce41d9ab9dc2f0d7e3fcc2ff53109450c08",
+  "patch_size": 2354776,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p20-patch.pck.b64",
+  "patch_version": "0.5.1-p20"
 }
