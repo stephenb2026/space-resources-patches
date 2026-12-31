@@ -1,4 +1,11 @@
 {
+  "apk_notes": "v0.6.0: Station L30, Automation/Exploration, rare crystals, Transmutation Lab, second Refinery/Bay, Guilds, notifications.",
+  "apk_required": false,
+  "apk_sha256": "455a4ab861d738d71244e0d53fd589d1a637ee55181ea40d19923f7d55b31c21",
+  "apk_size": 108917009,
+  "apk_url": "https://github.com/stephenb2026/space-resources-patches/releases/download/v0.6.0/Space-Resources-v0.6.0.apk",
+  "apk_version": "0.6.0",
+  "apk_version_code": 600,
   "base_version": "0.5.1",
   "notes": "Hotfix p27: update prompt stays open with download link, Copy link and retry.",
   "patch_encoding": "base64",
