@@ -1,9 +1,9 @@
 {
   "base_version": "0.5.1",
-  "notes": "Ag Dome rebalance: residents work while supplied, unavailable when starved, assigned-overflow upkeep penalty, resident-scaled burn, bigger dome storage. Starfield map, grey unsurveyed rings, research scientist/wording fixes, faster survey range.",
+  "notes": "Bridge to v0.6.0: new update checker plus v0.6.0 content (Station L30, Automation/Exploration, rare crystals, Transmutation Lab, second Refinery/Bay, Guilds, notifications).",
   "patch_encoding": "base64",
-  "patch_sha256": "25572b5ac3bdddc6cc0407954ec968dc42d457220d4a5c9e146b4bf2068c20ff",
-  "patch_size": 2518812,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p24-patch.pck.b64",
-  "patch_version": "0.5.1-p24"
+  "patch_sha256": "62ad0bed571258ae0c4b065a90d1af8bf8a100f2baba7b1b0a0a8b9fd5848347",
+  "patch_size": 3270892,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p25-patch.pck.b64",
+  "patch_version": "0.5.1-p25"
 }
