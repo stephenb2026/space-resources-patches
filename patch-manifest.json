@@ -1,9 +1,9 @@
 {
   "base_version": "0.5.1",
-  "notes": "Node-scaled refining; wait-for-full loads; net meter, banner, map and card cleanup.",
+  "notes": "Research bonuses rescaled; Ag Domes at Station L3 with rarity residents; Freighter transfer, 48h nebulas, net meter and card fixes.",
   "patch_encoding": "base64",
-  "patch_sha256": "8a88cc5846a5cc3af1fab7eaa40ad3b17172e379679f736c3e1be5dd5b0af879",
-  "patch_size": 2503628,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p22-patch.pck.b64",
-  "patch_version": "0.5.1-p22"
+  "patch_sha256": "4f1cb83ad5580a92cfd80831fc62a7e7306eea4bd52661aef2eae0acad3a8b9e",
+  "patch_size": 2508700,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p23-patch.pck.b64",
+  "patch_version": "0.5.1-p23"
 }
