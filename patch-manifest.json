@@ -1,4 +1,11 @@
 {
+  "apk_notes": "v0.6.0: Station L30, Automation/Exploration, rare crystals, Transmutation Lab, second Refinery/Bay, Guilds, notifications.",
+  "apk_required": false,
+  "apk_sha256": "c8805cb4b59c752457f42ee996f9211e67e0bea0c7955bf799db5a242484d6c1",
+  "apk_size": 108917009,
+  "apk_url": "https://github.com/stephenb2026/space-resources-patches/releases/download/v0.6.0/Space-Resources-v0.6.0.apk",
+  "apk_version": "0.6.0",
+  "apk_version_code": 600,
   "base_version": "0.5.1",
   "notes": "Bridge to v0.6.0: new update checker plus v0.6.0 content (Station L30, Automation/Exploration, rare crystals, Transmutation Lab, second Refinery/Bay, Guilds, notifications).",
   "patch_encoding": "base64",
