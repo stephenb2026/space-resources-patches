@@ -6,11 +6,11 @@
   "apk_url": "https://github.com/stephenb2026/space-resources-patches/releases/download/v0.6.0/Space-Resources-v0.6.0.apk",
   "apk_version": "0.6.0",
   "apk_version_code": 600,
-  "base_version": "0.5.1",
-  "notes": "Hotfix p27: update prompt stays open with download link, Copy link and retry.",
+  "base_version": "0.6.0",
+  "notes": "p1: QoL sweep, coordinate links, filters/sort, Scout L3, Droid Scout Wing, queued-route fix.",
   "patch_encoding": "base64",
-  "patch_sha256": "8a3206a0da310ac3cf1fe83ea966ff0fbcdf81b0f982108625d9120d49240ec3",
-  "patch_size": 3271116,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p27-patch.pck.b64",
-  "patch_version": "0.5.1-p27"
+  "patch_sha256": "b76a586fc8a57c52894fa2b23934f5e43392e4f3b0d4b9004474f3ed07332f2a",
+  "patch_size": 880044,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.6.0-p1-patch.pck.b64",
+  "patch_version": "0.6.0-p1"
 }
