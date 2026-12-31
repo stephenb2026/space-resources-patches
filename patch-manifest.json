@@ -1,9 +1,9 @@
 {
   "base_version": "0.5.1",
-  "notes": "Per-ship transport lines; refinery carry cap.",
+  "notes": "Node-scaled refining; wait-for-full loads; net meter, banner, map and card cleanup.",
   "patch_encoding": "base64",
-  "patch_sha256": "692989f73b41cca86b56d1f6f516cbfdea80f00a90413e4183f997b70ca7814d",
-  "patch_size": 2359592,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p21-patch.pck.b64",
-  "patch_version": "0.5.1-p21"
+  "patch_sha256": "8a88cc5846a5cc3af1fab7eaa40ad3b17172e379679f736c3e1be5dd5b0af879",
+  "patch_size": 2503628,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.5.1-p22-patch.pck.b64",
+  "patch_version": "0.5.1-p22"
 }
