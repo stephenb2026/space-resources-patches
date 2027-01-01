@@ -7,10 +7,10 @@
   "apk_version": "0.6.0",
   "apk_version_code": 600,
   "base_version": "0.6.0",
-  "notes": "p3: VIP perks, rig upkeep/dwell wear, Rare Yield L3 + crystal badges, inventory grouping, dock arms, research table fixes, footer/pause/details polish.",
+  "notes": "p4: Map View Filter, Fuel Stockpiled achievement fix, framed icons + v4 package icons, Rare Yield placement, Population Capacity I rebalance, Nebulas Discovered breakdown.",
   "patch_encoding": "base64",
-  "patch_sha256": "abfa9a971d11f7b51b6594af48542808bbfead0c336f3af64df0995b3f3a3c36",
-  "patch_size": 892556,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.6.0-p3-patch.pck.b64",
-  "patch_version": "0.6.0-p3"
+  "patch_sha256": "39aad7e5342618001bb79fb74423f0cdc088b11e94ea04a1422199327338ec9f",
+  "patch_size": 2345920,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.6.0-p4-patch.pck.b64",
+  "patch_version": "0.6.0-p4"
 }
