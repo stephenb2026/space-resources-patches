@@ -7,10 +7,10 @@
   "apk_version": "0.6.0",
   "apk_version_code": 600,
   "base_version": "0.6.0",
-  "notes": "p1: QoL sweep, coordinate links, filters/sort, Scout L3, Droid Scout Wing, queued-route fix.",
+  "notes": "p2: Scout vanish fix + recovery, OPEN removal/idle, landscape sizing, unlock audit, VIP 20-level rescale.",
   "patch_encoding": "base64",
-  "patch_sha256": "b76a586fc8a57c52894fa2b23934f5e43392e4f3b0d4b9004474f3ed07332f2a",
-  "patch_size": 880044,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.6.0-p1-patch.pck.b64",
-  "patch_version": "0.6.0-p1"
+  "patch_sha256": "aa51ee50782295b2cee13c1d133b0093318ad1fd0bb800cb079a632f283d9ec5",
+  "patch_size": 885500,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.6.0-p2-patch.pck.b64",
+  "patch_version": "0.6.0-p2"
 }
