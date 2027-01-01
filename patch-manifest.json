@@ -7,10 +7,10 @@
   "apk_version": "0.6.0",
   "apk_version_code": 600,
   "base_version": "0.6.0",
-  "notes": "p6 hotfix: Map View Filter Ships toggle, Rarity one line Unsurveyed first, wide Ore/Ice/Rigs/Ships/All toggle taps.",
+  "notes": "p7 hotfix: nearly worn-out empty idle ships at the Station now use a genuinely free Maintenance Bay slip instead of sitting idle beside it.",
   "patch_encoding": "base64",
-  "patch_sha256": "25249b6776c032ca6afc6e5759f15cd6820743c4665d3e42993e7220e188d59e",
-  "patch_size": 13938152,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.6.0-p6-patch.pck.b64",
-  "patch_version": "0.6.0-p6"
+  "patch_sha256": "faa2bb58102d90483789b1be46088bd4f6eff2732975b0aa02736c3e5f248f63",
+  "patch_size": 13938728,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.6.0-p7-patch.pck.b64",
+  "patch_version": "0.6.0-p7"
 }
