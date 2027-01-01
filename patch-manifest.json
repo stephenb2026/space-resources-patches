@@ -7,10 +7,10 @@
   "apk_version": "0.6.0",
   "apk_version_code": 600,
   "base_version": "0.6.0",
-  "notes": "p5: Rigs filter switch, unique research icons, hull gates, early fuel rebalance, Station building requirements, Food building costs, canon Rig T2, dock arms, node orbit, Fleet Most Worn/transport cancel, white menu text, warning/population dot, baked map dust.",
+  "notes": "p6 hotfix: Map View Filter Ships toggle, Rarity one line Unsurveyed first, wide Ore/Ice/Rigs/Ships/All toggle taps.",
   "patch_encoding": "base64",
-  "patch_sha256": "8bfa6c7b3bd765412ae1cffad0bab760019f5fc0a82880b519c0e747f9061515",
-  "patch_size": 13935864,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.6.0-p5-patch.pck.b64",
-  "patch_version": "0.6.0-p5"
+  "patch_sha256": "25249b6776c032ca6afc6e5759f15cd6820743c4665d3e42993e7220e188d59e",
+  "patch_size": 13938152,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.6.0-p6-patch.pck.b64",
+  "patch_version": "0.6.0-p6"
 }
