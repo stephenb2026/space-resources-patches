@@ -7,10 +7,10 @@
   "apk_version": "0.6.0",
   "apk_version_code": 600,
   "base_version": "0.6.0",
-  "notes": "p7 hotfix: nearly worn-out empty idle ships at the Station now use a genuinely free Maintenance Bay slip instead of sitting idle beside it.",
+  "notes": "p8: Tier 1 Station new socketed art, drawn larger, building sections light while working (Hydroponics half-lit idle, dark only upgrading), docked ships and Scout park farther out; Station T2-T5 master art; credit rebalance (rewards halved, sinks up, balances untouched); resource warnings by stock and time-to-empty; undiscovered-sector haze; VIP drawer values removed.",
   "patch_encoding": "base64",
-  "patch_sha256": "faa2bb58102d90483789b1be46088bd4f6eff2732975b0aa02736c3e5f248f63",
-  "patch_size": 13938728,
-  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.6.0-p7-patch.pck.b64",
-  "patch_version": "0.6.0-p7"
+  "patch_sha256": "6545f68f0eb8e0241c3df519283a338f39f0f225e8caa3e64e41c42516419514",
+  "patch_size": 19079536,
+  "patch_url": "https://raw.githubusercontent.com/stephenb2026/space-resources-patches/main/patches/Space-Resources-v0.6.0-p8-patch.pck.b64",
+  "patch_version": "0.6.0-p8"
 }
